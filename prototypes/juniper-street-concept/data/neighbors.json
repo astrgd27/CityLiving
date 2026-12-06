@@ -1,0 +1,42 @@
+[
+  {
+    "id": "marv", "name": "Marv", "personality": "chill", "subtype": "Homebody",
+    "catchphrase": "Partly cloudy, mostly fine.",
+    "greeting": "nod", "loves": ["hot_tea"], "likes": ["succulent", "sourdough"], "dislikes": ["iced_coffee"],
+    "home": "The Larkspur",
+    "look": {"skin": "#c98e63", "hair": "#6b6b6b", "hair_style": "bald_ring", "top": "#7fa7c9", "bottom": "#4d5a6b", "accessory": "beanie", "accessory_color": "#3d7a7a", "height": 0.95},
+    "schedule": {"morning": "park_bench_w", "afternoon": "park_center", "evening": "larkspur_stoop", "night": "home"}
+  },
+  {
+    "id": "pearl", "name": "Auntie Pearl", "personality": "sweetheart", "subtype": "Caretaker",
+    "catchphrase": "Eat something, you look thin.",
+    "greeting": "hug", "loves": ["sourdough", "dumplings"], "likes": ["hot_tea", "succulent"], "dislikes": ["sunglasses"],
+    "home": "Victorian flats",
+    "look": {"skin": "#e8c39e", "hair": "#e8e8f0", "hair_style": "bun", "top": "#d96c8a", "bottom": "#7a4b6b", "accessory": "glasses", "accessory_color": "#3a2a2a", "height": 0.88},
+    "schedule": {"morning": "store_front", "afternoon": "victorian_stoop", "evening": "park_bench_e", "night": "home"}
+  },
+  {
+    "id": "sal", "name": "Big Sal", "personality": "grump", "subtype": "Deadpan",
+    "catchphrase": "Sure, whatever.",
+    "greeting": "fist_bump", "loves": ["chess_set"], "likes": ["iced_coffee", "vinyl"], "dislikes": ["succulent"],
+    "home": "The Larkspur",
+    "look": {"skin": "#8d5a3b", "hair": "#1f1a17", "hair_style": "flat", "top": "#5f6f52", "bottom": "#3b3b3b", "accessory": "none", "accessory_color": "#000000", "height": 1.12},
+    "schedule": {"morning": "larkspur_stoop", "afternoon": "park_bench_e", "evening": "store_front", "night": "street_corner"}
+  },
+  {
+    "id": "lola", "name": "Lola Vex", "personality": "showoff", "subtype": "Influencer",
+    "catchphrase": "Hold on, let me get this.",
+    "greeting": "high_five", "loves": ["sunglasses", "iced_coffee"], "likes": ["vinyl"], "dislikes": ["pigeon_feather", "hot_tea"],
+    "home": "The Halcyon",
+    "look": {"skin": "#f1d0b5", "hair": "#ff6fb5", "hair_style": "long", "top": "#ffd23f", "bottom": "#2b2d42", "accessory": "sunglasses", "accessory_color": "#111111", "height": 1.0},
+    "schedule": {"morning": "home", "afternoon": "halcyon_door", "evening": "park_center", "night": "halcyon_door"}
+  },
+  {
+    "id": "theo", "name": "Theo", "personality": "conspiracist", "subtype": "Rare",
+    "catchphrase": "Wake up.",
+    "greeting": "wave", "loves": ["pigeon_feather"], "likes": ["chess_set", "dumplings"], "dislikes": ["sourdough"],
+    "home": "The Larkspur",
+    "look": {"skin": "#d7a77f", "hair": "#a0522d", "hair_style": "spiky", "top": "#8a8f5c", "bottom": "#5a4632", "accessory": "foil_hat", "accessory_color": "#c8ccd4", "height": 0.98},
+    "schedule": {"morning": "home", "afternoon": "street_corner", "evening": "park_bench_w", "night": "park_center"}
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "_comment": "size is [width, depth] in grid tiles; layer 'rug' can sit under other furniture.",
+  "futon":        {"name": "Futon",          "model": "bed_single_A",            "size": [2, 3], "layer": "floor"},
+  "double_bed":   {"name": "Double bed",     "model": "bed_double_A",            "size": [3, 3], "layer": "floor"},
+  "couch":        {"name": "Comfy couch",    "model": "couch_pillows",           "size": [3, 2], "layer": "floor"},
+  "armchair":     {"name": "Armchair",       "model": "armchair_pillows",        "size": [2, 2], "layer": "floor"},
+  "coffee_table": {"name": "Coffee table",   "model": "table_low",               "size": [2, 1], "layer": "floor", "scale": 0.8},
+  "side_table":   {"name": "Side table",     "model": "table_small",             "size": [1, 1], "layer": "floor"},
+  "dining_table": {"name": "Dining table",   "model": "table_medium",            "size": [2, 2], "layer": "floor"},
+  "chair":        {"name": "Wood chair",     "model": "chair_A_wood",            "size": [1, 1], "layer": "floor"},
+  "stool":        {"name": "Stool",          "model": "chair_stool_wood",        "size": [1, 1], "layer": "floor"},
+  "floor_lamp":   {"name": "Floor lamp",     "model": "lamp_standing",           "size": [1, 1], "layer": "floor"},
+  "dresser":      {"name": "Dresser",        "model": "cabinet_medium_decorated","size": [2, 1], "layer": "floor"},
+  "nightstand":   {"name": "Nightstand",     "model": "cabinet_small_decorated", "size": [1, 1], "layer": "floor"},
+  "big_cactus":   {"name": "Big cactus",     "model": "cactus_medium_A",         "size": [1, 1], "layer": "floor"},
+  "small_cactus": {"name": "Small cactus",   "model": "cactus_small_A",          "size": [1, 1], "layer": "floor"},
+  "striped_rug":  {"name": "Striped rug",    "model": "rug_rectangle_stripes_A", "size": [3, 2], "layer": "rug"},
+  "oval_rug":     {"name": "Oval rug",       "model": "rug_oval_A",              "size": [3, 2], "layer": "rug"}
+}

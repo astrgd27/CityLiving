@@ -1,0 +1,11 @@
+{
+  "hot_tea": {"name": "Hot tea", "icon": "🍵"},
+  "sourdough": {"name": "Sourdough loaf", "icon": "🍞"},
+  "vinyl": {"name": "Jazz vinyl", "icon": "💿"},
+  "succulent": {"name": "Tiny succulent", "icon": "🪴"},
+  "sunglasses": {"name": "Vintage sunglasses", "icon": "🕶"},
+  "chess_set": {"name": "Pocket chess set", "icon": "♟"},
+  "pigeon_feather": {"name": "Iridescent pigeon feather", "icon": "🪶"},
+  "iced_coffee": {"name": "Iced oat latte", "icon": "🥤"},
+  "dumplings": {"name": "Box of dumplings", "icon": "🥟"}
+}
