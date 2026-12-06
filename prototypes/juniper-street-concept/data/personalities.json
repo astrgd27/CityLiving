@@ -1,0 +1,148 @@
+{
+  "_comment": "Lines come from personality, not personal story. {catch} = neighbor catchphrase, {you} = how they address the player (nickname unlocks at the heart threshold), {city} = the city name, {item} = gift name.",
+  "chill": {
+    "label": "Chill",
+    "nickname": "buddy", "stranger_address": "new neighbor",
+    "hello": {
+      "stranger": ["Oh. Hey. You're the one in 3B, right? {catch}", "Mm. Morning, or... whatever time it is. Hi."],
+      "friendly": ["Hey {you}. Pull up a bench. {catch}", "There's {you}. Nice day to do absolutely nothing."],
+      "close": ["{you}! I saved you the sunny end of the bench.", "Was hoping you'd swing by. Tea's still warm."]
+    },
+    "time": {
+      "morning": ["The fog's still rolling off the hill. I like watching it leave.", "Early birds are out. Literally. Saw a parrot."],
+      "afternoon": ["Peak nap hours. I'm just resting my eyes outdoors.", "The sidewalk's warm. Cats know what's up."],
+      "evening": ["Golden hour. Everything on this block looks like a postcard.", "Streetlights coming on. My favorite part of the day."],
+      "night": ["Should be asleep. The radiator's doing its clanky thing.", "Quiet out. You can hear the cable car bell from here."]
+    },
+    "chat": {
+      "stranger": ["I don't do much. I watch the weather. It's a full-time job.", "The Larkspur's old, but the radiator hums a nice note."],
+      "friendly": ["You ever just lie on the floor and listen to the building? Try it.", "Saw a heron on the roof once. Nobody believed me. You believe me, right?"],
+      "close": ["Honestly, the block got cozier since you moved in. Don't make it weird.", "If you ever want to birdwatch at dawn, knock twice. I'll bring the thermos."]
+    },
+    "gift_love": ["Oh, {item}? That's... that's exactly my thing. Thanks, {you}.", "{item}! You get me. I'm gonna enjoy this so slowly."],
+    "gift_like": ["Hey, {item}. Nice. Thanks.", "Cool, cool. I'll find a spot for this."],
+    "gift_neutral": ["Huh. {item}. Okay, I'll hang onto it."],
+    "gift_dislike": ["Oh. {item}. It's a lot of energy for me, but thanks."],
+    "gift_done": ["You already gave me something today. Save some good vibes for tomorrow."],
+    "greet_right": ["*nods back slowly* ...Yeah. You get it.", "*the nod* Respect."],
+    "greet_wrong": ["Whoa, that's a lot of motion. A nod's plenty.", "Ha. Easy, {you}. Just a little nod works."],
+    "tired": ["I'm kinda talked out. Come find me later, yeah?"],
+    "bye": ["Later. {catch}", "Catch you around, {you}."]
+  },
+  "sweetheart": {
+    "label": "Sweetheart",
+    "nickname": "sweetie", "stranger_address": "dear",
+    "hello": {
+      "stranger": ["Oh! A new face on Juniper Street! Welcome, welcome. {catch}", "Hello, dear. Are you eating enough? You look like you aren't."],
+      "friendly": ["{you}! Come here, let me look at you. {catch}", "There you are! I was just telling the mailman about you."],
+      "close": ["My favorite neighbor! Don't tell the others. Well, you can tell them.", "{you}, I made too many dumplings again. That means some are yours."]
+    },
+    "time": {
+      "morning": ["The corner store gets fresh bread at seven. I'm always first. Always.", "Morning is for soup stock. And gossip. Mostly gossip."],
+      "afternoon": ["Afternoon tea is not optional, dear. It is the law.", "I've been watering everyone's window boxes. Nobody asked. They're welcome."],
+      "evening": ["Did you have dinner? Don't lie to me.", "The evening breeze off the bay! Bring a sweater, you'll catch something."],
+      "night": ["What are you doing up so late? Go to bed, {you}!", "I can't sleep either. Want some warm milk? I always have warm milk."]
+    },
+    "chat": {
+      "stranger": ["I've lived in the Victorian flats for thirty years. I know everyone. Everyone.", "If you need anything, sugar, eggs, a talking-to, I'm right there."],
+      "friendly": ["Marv thinks I don't see him napping on that bench. I see everything.", "You should meet my grandson. He's a dentist. He's very tall."],
+      "close": ["You know, you remind me of me when I first came to {city}. Big eyes, empty fridge.", "I keep a spare key for you now. For emergencies. Or for soup."]
+    },
+    "gift_love": ["{item}! Oh, you shouldn't have! Oh, I love it! Come here!", "For me? {item}? You are a treasure, {you}. A treasure."],
+    "gift_like": ["How thoughtful! {item}, lovely.", "Aww, {item}. You're so sweet."],
+    "gift_neutral": ["Oh, {item}! I'm sure I'll find a use. Thank you, dear."],
+    "gift_dislike": ["{item}... how modern. Thank you, dear. *pats your cheek*"],
+    "gift_done": ["You already spoiled me today! Save your money, dear."],
+    "greet_right": ["*squeezes you tight* Oh, that's the stuff!", "A hug! Finally, someone on this block with manners."],
+    "greet_wrong": ["What is this? Come here, give Auntie a proper hug.", "Oh, you young people and your gestures. Hugs, dear. Hugs."],
+    "tired": ["Go on, go see the others. I'll be here. I'm always here."],
+    "bye": ["Bye bye! {catch}", "Take care, {you}. Wear a jacket!"]
+  },
+  "grump": {
+    "label": "Grump",
+    "nickname": "kid", "stranger_address": "pal",
+    "hello": {
+      "stranger": ["Yeah?", "You need something? {catch}"],
+      "friendly": ["Oh. It's you. ...Hey, {you}.", "{catch} ...That means hi."],
+      "close": ["{you}. Good. I was getting bored of everyone else.", "Took you long enough. Sit."]
+    },
+    "time": {
+      "morning": ["Mornings. Overrated. Coffee's the only good part.", "The garbage truck comes at six. Every day. I'm awake for it every day."],
+      "afternoon": ["Too bright. Who approved this much sun.", "Tourists asked me for directions. I gave them directions. To somewhere."],
+      "evening": ["Store's about to close. Good. Less people.", "Evenings are fine. I'll allow evenings."],
+      "night": ["Can't sleep. Building's too quiet. Then too loud. Then quiet.", "Night shift of standing on a corner. Unpaid."]
+    },
+    "chat": {
+      "stranger": ["The Larkspur's landlord hasn't fixed anything since 1994. Respect, honestly.", "I'm not a people person. I'm a chess person."],
+      "friendly": ["You play chess? No? Figures. You'd lose anyway.", "Theo thinks the pigeons are cameras. ...I'm not saying he's right."],
+      "close": ["...You're alright, {you}. Don't spread it around.", "If anyone gives you trouble on this block, you tell me. I'll stare at them."]
+    },
+    "gift_love": ["{item}. ...Huh. Okay. That's actually good. Thanks, {you}.", "Where'd you find {item}? ...Never mind. Thanks."],
+    "gift_like": ["{item}. Fine. Good, even.", "Not bad. I'll keep it."],
+    "gift_neutral": ["{item}. Sure, whatever."],
+    "gift_dislike": ["{item}? What am I supposed to do with this? ...I'll keep it. Somewhere."],
+    "gift_done": ["One gift a day, max. I'm not running a shop."],
+    "greet_right": ["*bumps your fist* ...Yeah, okay. That works.", "*fist bump* Don't make it a thing."],
+    "greet_wrong": ["No. Absolutely not. Fist bump or nothing.", "We don't do that here."],
+    "tired": ["We talked. It was fine. Go away for a bit."],
+    "bye": ["Yep. {catch}", "See ya, {you}."]
+  },
+  "showoff": {
+    "label": "Showoff",
+    "nickname": "babe", "stranger_address": "new person",
+    "hello": {
+      "stranger": ["Oh hi! Wait, hold that pose. {catch}", "Are you new? Your look is... a start."],
+      "friendly": ["{you}! Okay, the outfit today? Seven out of ten. Growth!", "Hi hi hi! You're in my story later, just so you know."],
+      "close": ["{you}! My followers ask about you now. You're welcome.", "Best-dressed neighbor award goes to... me. Runner-up? You."]
+    },
+    "time": {
+      "morning": ["I don't do mornings. I'm only up because the light is good.", "Morning skincare took ninety minutes. Worth it."],
+      "afternoon": ["The Halcyon lobby has the best mirrors in {city}. Don't tell anyone.", "Afternoon outfit change number two. Still not final."],
+      "evening": ["Golden hour, babe. Everyone looks good right now. Even Sal.", "I'm about to go live. Do you want to be in it? Don't answer, you are."],
+      "night": ["Night content hits different. Neon is my color.", "The tower's rooftop at night? Iconic. You have to come up sometime."]
+    },
+    "chat": {
+      "stranger": ["I moved into the Halcyon for the view. And the doorman. His name is Gerald. He's my biggest fan.", "My channel is mostly outfits and neighborhood drama. Mostly drama."],
+      "friendly": ["Pearl says I'm 'a lot.' I say I'm 'enough for everyone.'", "I tried to film Marv for a 'day in the life.' He slept the entire time. It got two million views."],
+      "close": ["Okay, real talk? This block is the first place that feels like a home and not a set. Don't clip that.", "I'm doing a 'neighbors I'd trust with my phone' video. You're the only one on it."]
+    },
+    "gift_love": ["{item}?! Stop. STOP. Okay, unboxing this on camera. Again.", "Oh, {item} is SO me. You have taste, {you}. Finally!"],
+    "gift_like": ["Cute! {item}. It'll work in the background of a shot.", "{item}, love that for me."],
+    "gift_neutral": ["{item}. Okay. It's giving... something."],
+    "gift_dislike": ["Ew, {item}? Babe. No. I'll keep it, but it's not going on the grid."],
+    "gift_done": ["You already gave me a gift today! Let me post the first one."],
+    "greet_right": ["*high five!* Yes! Again, for the camera!", "Up top! Ugh, perfect form."],
+    "greet_wrong": ["Is that... a vibe? High fives only, babe.", "Wait, cut. Let's redo that as a high five."],
+    "tired": ["Okay, social battery at 3 percent. Talk later!"],
+    "bye": ["Byeee! {catch}", "Smash that follow button, {you}! Kidding. Sort of."]
+  },
+  "conspiracist": {
+    "label": "Conspiracist (rare)",
+    "nickname": "fellow seeker", "stranger_address": "citizen",
+    "hello": {
+      "stranger": ["*squints* You're not one of them, are you? {catch}", "Psst. Don't look up. The pigeons are recording."],
+      "friendly": ["{you}. You came back. That means they haven't gotten to you yet.", "Good timing. I need a witness. {catch}"],
+      "close": ["{you}! My most trusted operative. Status report?", "I've cleared you at the highest level. Level Pigeon."]
+    },
+    "time": {
+      "morning": ["The fog comes in every morning. Same time. Every time. Think about it.", "The cable car bell rang four times today. Four. Times."],
+      "afternoon": ["Afternoon is when the pigeons change shifts. Watch the rooftops.", "The corner store restocks at noon. Who restocks the restockers?"],
+      "evening": ["Streetlights turn on one by one. Not all at once. Why? I've asked. No one answers.", "Evening is safest. The fog is still getting dressed."],
+      "night": ["Night is when I do my best investigating. And snacking.", "Shh. Listen. Hear that hum? That's the city thinking."]
+    },
+    "chat": {
+      "stranger": ["The fog has a name. Marlon. Marlon knows things.", "I live in the Larkspur because the walls are too thick for them to hear through."],
+      "friendly": ["The Halcyon wasn't there ten years ago. Or WAS it? ...It wasn't. I checked.", "Big Sal says I'm paranoid. Big Sal also hasn't blinked in front of me once. Interesting."],
+      "close": ["Between you and me? I don't think it's a conspiracy. I think the city just likes us.", "I made you a tinfoil hat. It's in your mailbox. Wear it in good health."]
+    },
+    "gift_love": ["{item}... the shimmer... this is EVIDENCE. Thank you, {you}!", "A {item}! You understand the mission!"],
+    "gift_like": ["{item}. Useful. I'll file it under 'probably safe.'", "Hm. {item}. I'll scan it later."],
+    "gift_neutral": ["{item}? Could be a tracker. Could be a gift. I'll take the chance."],
+    "gift_dislike": ["{item}. That's exactly what they WANT me to eat."],
+    "gift_done": ["Two gifts in one day? That's a pattern. Patterns get noticed. Tomorrow."],
+    "greet_right": ["*waves back, glances at the sky* ...Good. Nobody saw that.", "The wave! You remembered the signal!"],
+    "greet_wrong": ["Too conspicuous! A simple wave. Like a normal civilian.", "No no no. Wave. Casually. They're watching."],
+    "tired": ["I have to go recalibrate. Mentally. Talk later."],
+    "bye": ["Stay vigilant. {catch}", "If anyone asks, we never spoke, {you}."]
+  }
+}
